@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "top": "poop:block/top",
+    "bottom": "poop:block/top",
+    "side": "poop:block/side"
+  }
+}
